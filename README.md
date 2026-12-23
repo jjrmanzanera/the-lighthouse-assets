@@ -18,3 +18,6 @@ Nothing here is private: no names, no location of anyone, no personal data.
 4. `src/stage.py`: Blender Cycles renders each sea once, with the sky, seven suns, the moon, the lantern and the windows in separate light groups.
 5. `src/develop.py`, `src/grade.py`, `src/batch.py`: each light is denoised and all are mixed in linear light for the hour, the weather and the season.
 6. `src/life.py`, `src/lifegrade.py`, `src/fx.py`: cut-outs and clear layers with the same camera and lights.
+
+## Checked
+`src/jobs.json` holds the test scenarios, `src/shoot.mjs` runs the real widget code and `src/paint.py` draws what it lays out: see `previews/scenarios.jpg`. `src/exist.mjs` runs 12,000 random moments and looks for missing files. `src/t.mjs` compares sun and moon with Astronomy Engine.
