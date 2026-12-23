@@ -1,0 +1,2 @@
+import json,os,sys
+E='/home/claude/work/engine2/'; r=lambda f:open(E+f).read(); rev=json.load(open(E+'rev.json')); spot=r('spot.json') if os.path.exists(E+'spot.json') else '{}'; e=r('engine.js').replace('__SPOT__',spot.strip()); v=r('view.js').replace('__REV__',json.dumps(rev)).replace('__VIEW__',r('viewurl').strip()); open('/home/claude/work/widget2/widget.js','w').write(e+v); print(len(e+v),(e+v).count('\n'))

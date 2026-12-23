@@ -1,0 +1,23 @@
+[
+{"name":"01 amanecer despejado","at":"2027-05-14T05:15:00Z","sky":{"cloud":8,"code":0,"hs":1.1,"wind":4}},
+{"name":"02 mediodía soleado","at":"2027-06-24T12:50:00Z","sky":{"cloud":5,"code":0,"hs":0.5,"wind":3}},
+{"name":"03 tarde nublada","at":"2027-04-20T16:40:00Z","sky":{"cloud":96,"code":3,"hs":2.0,"wind":8}},
+{"name":"04 atardecer dorado","at":"2027-08-18T19:10:00Z","sky":{"cloud":12,"code":1,"hs":1.9,"wind":6}},
+{"name":"05 noche despejada","at":"2027-09-29T23:30:00Z","sky":{"cloud":6,"code":0,"hs":1.2,"wind":5}},
+{"name":"06 noche con luna","at":"2027-02-21T03:30:00Z","sky":{"cloud":6,"code":0,"hs":2.0,"wind":6}},
+{"name":"07 niebla intensa","at":"2027-07-03T10:00:00Z","sky":{"cloud":100,"code":45,"vis":200,"hs":0.9,"wind":2}},
+{"name":"08 lluvia","at":"2026-12-29T13:10:00Z","sky":{"cloud":95,"code":61,"rain":1.1,"hs":2.4,"wind":9}},
+{"name":"09 temporal marítimo","at":"2027-01-11T12:30:00Z","sky":{"cloud":92,"code":63,"rain":2.8,"hs":7.2,"wind":21,"per":13}},
+{"name":"10 tormenta nocturna","at":"2027-01-11T21:10:00Z","sky":{"cloud":100,"code":95,"rain":4,"hs":5.1,"wind":19}},
+{"name":"11 delfines","find":"dolphins","from":"2027-05-01T09:00:00Z","sky":{"cloud":20,"hs":1.1,"wind":5}},
+{"name":"12 embarcación","find":"yacht-r","from":"2027-07-01T09:00:00Z","sky":{"cloud":55,"code":2,"hs":1.0,"wind":6}},
+{"name":"13 primavera","at":"2027-04-28T10:00:00Z","sky":{"cloud":18,"hs":1.8}},
+{"name":"14 invierno, escarcha","at":"2027-01-19T10:50:00Z","sky":{"cloud":15,"temp":-1,"hs":2.9,"wind":7}},
+{"name":"15 sin conexión","at":"2027-03-20T15:30:00Z","offline":true},
+{"name":"16 falla la API marina","at":"2027-10-12T15:50:00Z","sky":{"cloud":60,"code":2,"wind":13,"noSea":true}},
+{"name":"17 datos incompletos","at":"2027-10-12T09:20:00Z","sky":{"cloud":60,"code":2,"temp":null,"vis":null,"dir":null,"rain":null,"hs":2.2}},
+{"name":"18 arcoíris","at":"2027-04-02T09:30:00Z","sky":{"cloud":60,"code":80,"rain":0.4,"before":61,"hs":1.7}},
+{"name":"19 siete días sin actualizar","at":"2027-01-19T17:15:00Z","stale":7},
+{"name":"20 un año después","at":"2028-01-02T16:55:00Z","sky":{"cloud":20,"hs":3.2,"wind":10}},
+{"name":"21 aurora","find":"aurora","from":"2027-01-10T20:00:00Z","sky":{"cloud":5,"code":0,"hs":1.0,"wind":4}}
+]

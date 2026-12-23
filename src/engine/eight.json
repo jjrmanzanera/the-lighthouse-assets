@@ -1,0 +1,10 @@
+[
+{"name":"1 Mañana despejada","find":"yacht","from":"2027-06-08T08:00:00Z","hours":[8,11],"sky":{"cloud":8,"code":0,"hs":1.1,"wind":4,"dir":250}},
+{"name":"2 Día cubierto","at":"2027-04-20T13:00:00Z","sky":{"cloud":97,"code":3,"hs":2.1,"wind":8}},
+{"name":"3 Niebla con mar gruesa","at":"2027-07-03T10:00:00Z","sky":{"cloud":100,"code":45,"vis":200,"hs":3.2,"wind":3}},
+{"name":"4 Lluvia","at":"2026-12-29T13:10:00Z","sky":{"cloud":95,"code":61,"rain":1.1,"hs":2.4,"wind":9}},
+{"name":"5 Temporal","at":"2027-01-11T12:30:00Z","sky":{"cloud":92,"code":63,"rain":2.8,"hs":7.2,"wind":21,"per":13}},
+{"name":"6 Atardecer","find":"trawler","from":"2027-08-10T18:30:00Z","hours":[19.3,19.95],"sky":{"cloud":12,"code":1,"hs":1.9,"wind":6}},
+{"name":"7 Noche con luna","at":"2027-02-21T03:30:00Z","sky":{"cloud":6,"code":0,"hs":2.0,"wind":6}},
+{"name":"8 Noche de tormenta","at":"2027-01-11T21:40:00Z","sky":{"cloud":100,"code":65,"rain":4,"hs":5.1,"wind":19}}
+]
